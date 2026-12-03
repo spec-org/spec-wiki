@@ -1,5 +1,9 @@
 ## PHASE 2: October 1<sup>st</sup> 2021 - September 30<sup>th</sup> 2026
 
+208\) J Li, P Pokhilko, CN Yeh, MA Morales, D Zgid, 
+“Analytic sc*GW* nuclear gradients with the resolution-of-identity approximation”, *arXiv preprint* (2026);
+[arXiv:2611.33536](https://arxiv.org/abs/2611.33536)
+
 207\) K. Kapás, D. Sulz, C. Verhoeven, M. A. Werner, Ö. Legeza, C.
 Lubich, “Diversifying time evolution of matrix product states using
 BUGs”, *arXiv preprint* (2026);
