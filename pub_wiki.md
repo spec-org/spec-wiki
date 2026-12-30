@@ -1,5 +1,9 @@
 ## PHASE 2: October 1<sup>st</sup> 2021 - September 30<sup>th</sup> 2026
 
+209\) L. H. Nguyen, T. H. Dunning, S. S. Xantheas and R. Lindh, 
+“Choosing, Building and Keeping a Valence Active Space in CASSCF: A Tutorial on Starting Orbitals, Stability and Diagnostics”, *ChemRxiv preprint* (2026);
+[chemrxiv.15014227](https://doi.org/10.26434/chemrxiv.15014227/v1)
+
 208\) J Li, P Pokhilko, CN Yeh, MA Morales, D Zgid, 
 “Analytic sc*GW* nuclear gradients with the resolution-of-identity approximation”, *arXiv preprint* (2026);
 [arXiv:2611.33536](https://arxiv.org/abs/2611.33536)
